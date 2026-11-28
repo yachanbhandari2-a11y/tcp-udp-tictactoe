@@ -24,4 +24,4 @@ Two game windows open. Click cells to play, move the mouse over the board,
 use the reaction buttons, and try the packet loss slider.
 
 ## Author
-Yachan Bhandari (26014490). Built with the help of Claude (Anthropic's AI assistant).
+Yachan Bhandari.
